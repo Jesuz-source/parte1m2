@@ -4,7 +4,7 @@ Integrantes:
 - Kauan Andrade da Cunha - 11261104131
 - Gustavo Henrique de Jesuz - 11261103544
 - Guilherme Brunialti - 11261103533
-- João Pedro Rodrigues de Oliveira - 11261104385
+- João Vitor Rodrigues de Oliveira - 11261104385
 
 Variante: Álbuns de Música
 
